@@ -1545,15 +1545,15 @@
       "date": "2026-12-07",
       "pe": 25.06,
       "pe_pct": 12.5,
-      "vix": 21.67,
+      "vix": 21.9,
       "ndx": 26895,
       "dd_pct": -14.24,
       "tier": "low",
       "phase": "①",
-      "score": 69,
+      "score": 70,
       "daily": 6000,
-      "premium": 15.4
+      "premium": 14.8
     }
   ],
-  "last_data_hash": "25.06|21.67|26895"
+  "last_data_hash": "25.06|21.90|26895"
 }
