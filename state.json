@@ -1636,15 +1636,15 @@
       "date": "2026-12-14",
       "pe": 24.44,
       "pe_pct": 8.8,
-      "vix": 23.25,
+      "vix": 22.93,
       "ndx": 26312,
       "dd_pct": -16.1,
       "tier": "low",
       "phase": "①",
       "score": 73,
       "daily": 9000,
-      "premium": 20.7
+      "premium": 20.6
     }
   ],
-  "last_data_hash": "24.44|23.25|26312"
+  "last_data_hash": "24.44|22.93|26312"
 }
