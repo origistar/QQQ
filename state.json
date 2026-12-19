@@ -1696,7 +1696,20 @@
       "score": 64,
       "daily": 6000,
       "premium": 17.2
+    },
+    {
+      "date": "2026-12-19",
+      "pe": 25.36,
+      "pe_pct": 14.6,
+      "vix": 17.39,
+      "ndx": 27826,
+      "dd_pct": -11.27,
+      "tier": "low",
+      "phase": "①",
+      "score": 63,
+      "daily": 4000,
+      "premium": 17.2
     }
   ],
-  "last_data_hash": "25.36|18.11|27751"
+  "last_data_hash": "25.36|17.39|27826"
 }
