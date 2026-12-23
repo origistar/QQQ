@@ -1753,15 +1753,15 @@
       "date": "2026-12-23",
       "pe": 28.09,
       "pe_pct": 35.2,
-      "vix": 17.35,
-      "ndx": 27528,
-      "dd_pct": -12.22,
+      "vix": 15.84,
+      "ndx": 27759,
+      "dd_pct": -11.49,
       "tier": "mid_low",
       "phase": "①",
-      "score": 56,
+      "score": 54,
       "daily": 3000,
-      "premium": 17.6
+      "premium": 20.2
     }
   ],
-  "last_data_hash": "28.09|17.35|27528"
+  "last_data_hash": "28.09|15.84|27759"
 }
