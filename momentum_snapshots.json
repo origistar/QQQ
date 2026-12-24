@@ -15868,5 +15868,143 @@
       },
       "desc": "iShares MSCI USA Momentum Factor ETF（季度调仓）"
     }
+  },
+  "2026-12-24": {
+    "SPMO": {
+      "top": [
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "pct": 11.44
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 7.37
+        },
+        {
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "pct": 5.52
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet Inc Class A",
+          "pct": 4.94
+        },
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "pct": 4.71
+        },
+        {
+          "symbol": "GOOG",
+          "name": "Alphabet Inc Class C",
+          "pct": 3.97
+        },
+        {
+          "symbol": "XOM",
+          "name": "ExxonMobil Holdings Corp",
+          "pct": 3.61
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel Corp",
+          "pct": 3.27
+        },
+        {
+          "symbol": "MRK",
+          "name": "Merck & Co Inc",
+          "pct": 2.51
+        },
+        {
+          "symbol": "CSCO",
+          "name": "Cisco Systems Inc",
+          "pct": 2.51
+        }
+      ],
+      "sectors": {
+        "realestate": 2.69,
+        "consumer_cyclical": 1.68,
+        "basic_materials": 0.77,
+        "consumer_defensive": 3.02,
+        "technology": 47.44,
+        "communication_services": 9.0,
+        "financial_services": 7.73,
+        "utilities": 0.24,
+        "industrials": 8.25,
+        "energy": 6.55,
+        "healthcare": 12.64
+      },
+      "desc": "Invesco S&P 500 Momentum ETF（半年度调仓）"
+    },
+    "MTUM": {
+      "top": [
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "pct": 4.59
+        },
+        {
+          "symbol": "XOM",
+          "name": "ExxonMobil Holdings Corp",
+          "pct": 4.58
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 4.46
+        },
+        {
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "pct": 4.4
+        },
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "pct": 3.97
+        },
+        {
+          "symbol": "ABBV",
+          "name": "AbbVie Inc",
+          "pct": 3.85
+        },
+        {
+          "symbol": "PANW",
+          "name": "Palo Alto Networks Inc",
+          "pct": 3.29
+        },
+        {
+          "symbol": "MRK",
+          "name": "Merck & Co Inc",
+          "pct": 3.11
+        },
+        {
+          "symbol": "KO",
+          "name": "Coca-Cola Co",
+          "pct": 2.9
+        },
+        {
+          "symbol": "CVX",
+          "name": "Chevron Corp",
+          "pct": 2.75
+        }
+      ],
+      "sectors": {
+        "realestate": 2.19,
+        "consumer_cyclical": 1.99,
+        "basic_materials": 1.01,
+        "consumer_defensive": 4.02,
+        "technology": 39.84,
+        "communication_services": 0.0,
+        "financial_services": 5.83,
+        "utilities": 0.23,
+        "industrials": 6.64,
+        "energy": 13.16,
+        "healthcare": 25.07
+      },
+      "desc": "iShares MSCI USA Momentum Factor ETF（季度调仓）"
+    }
   }
 }
