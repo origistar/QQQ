@@ -1878,6 +1878,19 @@
       "score": 58,
       "daily": 4000,
       "premium": 18.7
+    },
+    {
+      "date": "2027-01-02",
+      "pe": 27.8,
+      "pe_pct": 31.2,
+      "vix": 17.69,
+      "ndx": 27264,
+      "dd_pct": -13.06,
+      "tier": "low",
+      "phase": "①",
+      "score": 58,
+      "daily": 4000,
+      "premium": 18.7
     }
   ],
   "last_data_hash": "27.80|17.69|27264"
